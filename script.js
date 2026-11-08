@@ -115,7 +115,7 @@ const commands = {
     masterhive: `
         <div class="command-output">
             <div class="block">
-                <p class="section-title" style="color: #e86464;">MasterHive.AI — Health-Data Platform Startup</p>
+                <p class="section-title" style="color: #e86464;"><a href="https://masterhive.vn" target="_blank" style="color: #83a6ff;">MasterHive.vn</a> — Health-Data Platform Startup</p>
                 <p><i>Founding Member</i> | 2026 - Present</p>
             </div>
 

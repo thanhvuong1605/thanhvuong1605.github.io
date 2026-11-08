@@ -21,6 +21,8 @@ const commands = sandbox.__commands;
 
 function strip(html) {
     return html
+        // keep link targets so the agent can answer "what's the URL of X?"
+        .replace(/<a\s[^>]*href="(https?:[^"]+)"[^>]*>([\s\S]*?)<\/a>/g, '$2 ($1)')
         .replace(/<[^>]+>/g, ' ')
         .replace(/&amp;/g, '&')
         .replace(/&lt;/g, '<')
