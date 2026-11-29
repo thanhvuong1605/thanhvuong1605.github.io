@@ -24,6 +24,7 @@ const commands = {
             <div class="block">
                 <p>Type a company name to see detailed experience:</p>
                 <div class="nav-links" style="margin-top: 1.5rem;">
+                    <a href="#" data-command="vetcgo">vetcgo</a>
                     <a href="#" data-command="masterhive">masterhive</a>
                     <a href="#" data-command="be">be</a>
                     <a href="#" data-command="sendo">sendo</a>
@@ -35,6 +36,42 @@ const commands = {
         </div>
     `,
     
+    vetcgo: `
+        <div class="command-output">
+            <div class="block">
+                <p class="section-title" style="color: #e86464;">VETCGO - Mobility Super-app</p>
+                <p><i>Head of Technology</i> | 06/2026 - Present</p>
+            </div>
+
+            <div class="block">
+                <p style="margin-top: 1.5rem;">Own technology from 0 to 1 for a multi-service mobility super-app: product architecture, platform, delivery pipeline and engineering culture.</p>
+            </div>
+
+            <div class="block">
+                <p style="color: var(--accent-color); margin-top: 1rem;">Mobility Products (0 → 1)</p>
+                <ul>
+                    <li>Built the core mobility services from scratch: <strong>ride-hailing</strong>, <strong>carpooling</strong>, <strong>car rental</strong> and <strong>fleet management</strong>, with customer and driver mobile apps, web portals and an operations console</li>
+                    <li>Designed a <strong>super-app platform architecture</strong>: shared services (identity &amp; OTP, payments &amp; e-wallet, push notifications, feature flags &amp; gradual rollout) reused by thin product verticals, connected through versioned gRPC contracts and events</li>
+                </ul>
+            </div>
+
+            <div class="block">
+                <p style="color: var(--accent-color); margin-top: 1rem;">CI/CD &amp; Platform Engineering</p>
+                <ul>
+                    <li>Set up <strong>CI/CD from scratch</strong>: reusable pipelines for lint, tests, contract publishing, image build &amp; scanning, and <strong>GitOps deployment</strong> with ArgoCD on Kubernetes, with secrets managed in Vault</li>
+                    <li>Standardized <strong>Go microservices</strong> with shared libraries and a service template for configuration, observability and testing</li>
+                </ul>
+            </div>
+
+            <div class="block">
+                <p style="color: var(--accent-color); margin-top: 1rem;">AI-Native Engineering Culture</p>
+                <ul>
+                    <li>Built an <strong>AI-native engineering culture</strong>: AI coding agents in the daily development workflow, guided by shared agent skills and repository playbooks that encode the team's architecture and coding conventions</li>
+                </ul>
+            </div>
+        </div>
+    `,
+
     be: `
         <div class="command-output">
             <div class="block">
@@ -470,7 +507,7 @@ const commands = {
                 <p class="section-title" style="color: #e86464;">Available commands:</p>
                 <ul>
                     <li><span style="color: var(--accent-color);">about</span> - Learn about Thanh Vuong</li>
-                    <li><span style="color: var(--accent-color);">experience</span> - View work experience (then type: masterhive, be, sendo, fpt, volunteer, or other)</li>
+                    <li><span style="color: var(--accent-color);">experience</span> - View work experience (then type: vetcgo, masterhive, be, sendo, fpt, volunteer, or other)</li>
                     <li><span style="color: var(--accent-color);">education</span> - Academic background</li>
                 </ul>
             </div>
