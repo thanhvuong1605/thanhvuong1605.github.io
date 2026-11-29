@@ -39,18 +39,18 @@ const commands = {
     vetcgo: `
         <div class="command-output">
             <div class="block">
-                <p class="section-title" style="color: #e86464;">VETCGO - Mobility Super-app</p>
+                <p class="section-title" style="color: #e86464;">VETCGO - Member of Tasco</p>
                 <p><i>Head of Technology</i> | 06/2026 - Present</p>
             </div>
 
             <div class="block">
-                <p style="margin-top: 1.5rem;">Own technology from 0 to 1 for a multi-service mobility super-app: product architecture, platform, delivery pipeline and engineering culture.</p>
+                <p style="margin-top: 1.5rem;">Took a multi-service mobility super-app from 0 to 1 and into production: product architecture, platform, delivery pipeline and engineering culture.</p>
             </div>
 
             <div class="block">
                 <p style="color: var(--accent-color); margin-top: 1rem;">Mobility Products (0 → 1)</p>
                 <ul>
-                    <li>Built the core mobility services from scratch: <strong>ride-hailing</strong>, <strong>carpooling</strong>, <strong>car rental</strong> and <strong>fleet management</strong>, with customer and driver mobile apps, web portals and an operations console</li>
+                    <li>Built from scratch and <strong>launched to production</strong> the core mobility services: <strong>ride-hailing</strong>, <strong>carpooling</strong>, <strong>car rental</strong> and <strong>fleet management</strong>, with customer and driver mobile apps, web portals and an operations console</li>
                     <li>Designed a <strong>super-app platform architecture</strong>: shared services (identity &amp; OTP, payments &amp; e-wallet, push notifications, feature flags &amp; gradual rollout) reused by thin product verticals, connected through versioned gRPC contracts and events</li>
                 </ul>
             </div>
